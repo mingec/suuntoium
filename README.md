@@ -22,7 +22,7 @@
 环境要求：**Python 3.10+**（无需安装任何第三方依赖包）。
 
 ```bash
-git clone https://github.com/<your-username>/suuntoium.git
+git clone https://github.com/mingec/suuntoium.git
 cd suuntoium
 
 # 推荐：可编辑安装，安装后可在任意目录直接运行 `suuntoium`
