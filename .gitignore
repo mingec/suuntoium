@@ -1,0 +1,27 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+
+# Local reference repositories
+reference/
+
+# Secrets, local sessions, and exported user data
+.env
+session.json
+*.apk
+*.xapk
+*.fit
+*.ndjson
+exports/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
